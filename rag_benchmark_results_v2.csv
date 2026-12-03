@@ -1,0 +1,76 @@
+id,answerable,top_score,gated,doc_hit,cited,refused,pass,question,answer
+1,True,0.673,False,True,True,False,True,What battery level and temperature range should I use when storing my DJI D-RTK 3 for more than three months?,"For storing your DJI D-RTK 3 for more than three months, it is recommended to store the product in an environment at a temperature range from -5° to 30° C (23° to 86° F) [DJI D-RTK 3, p. 16]. Additionally, the battery should be stored with a power level between 30% to 50%."
+2,True,0.797,False,True,True,True,False,Can I update the DJI D-RTK 3 firmware using DJI Pilot 2 in Rover Station mode?,"I don't have that information. [DJI D-RTK 3, p. 15]"
+3,True,0.773,False,True,True,False,True,"How do I use the power button on the DJI D-RTK 3 to switch operating modes, enter linking status in rover mode, or reset the password in base station mode?","To switch operating modes, enter linking status in rover mode, or reset the password in base station mode, press and hold the power button for specific durations:
+
+- For entering linking status in rover mode: Press and hold the power button for 8 seconds.
+- For resetting the password in base station mode: Press and hold the power button for 8 seconds.
+- Other modes are not supported with the power button. [DJI D-RTK 3, p. 11]"
+4,True,0.7,False,True,True,False,True,How far away from high-power radio emission sources and high-voltage transmission lines should the DJI D-RTK 3 be placed?,"The DJI D-RTK 3 should be at least 200 m away from high-power radio emission sources and at least 50 m away from high-voltage transmission lines. [DJI D-RTK 3, p. 9]"
+5,True,0.609,False,True,True,False,True,What file formats does the DJI D-RTK 3 export in Base/Relay Station mode versus Rover Station mode?,"Base/Relay Station mode exports raw satellite observation data in DAT format files following the RTCM3.2 protocol. Rover Station mode requires watching the tutorial video for specific usage information. [DJI D-RTK 3, p. 13]"
+6,True,0.748,False,True,True,False,True,"What kind of charger is recommended to activate and charge the DJI D-RTK 3 battery, and what happens if I use a 5V charger?","For activating and charging the DJI D-RTK 3 battery, a PD3.0 USB charger with a voltage from 9 to 15 V is recommended, such as DJI 65W Portable Charger. Using a 5V charger can only charge the product after powering it off. [DJI D-RTK 3, p. 8]"
+7,True,0.75,False,True,True,False,True,What are the flight height and range restrictions on the DJI Air 3S when not connected or logged into the DJI Fly app?,"When not connected or logged into the DJI Fly app during flight, the DJI Air 3S is restricted to a height of 98.4 ft (30 m) and a range of 164 ft (50 m) [DJI Air 3S, p. 4]."
+8,True,0.737,False,True,True,False,True,"In ActiveTrack on the DJI Air 3S, what is the maximum follow distance for people versus vehicles/boats, and what is the max tracking speed?","[ActiveTrack, p. 29]  
+The max supported follow distance of the aircraft and subject are as follows:  
+Subject People Vehicles/Boats  
+Horizontal Distance 20 m 100 m  
+Altitude 20 m 100 m  
+
+[ActiveTrack, p. 29]  
+The maximum tracking speed of the aircraft is 15 m/s."
+9,True,0.67,False,True,True,False,True,How much clearance space is required around the DJI Air 3S when using QuickShots Boomerang and Asteroid modes?,"For QuickShots Boomerang, allow a radius of at least 30 m (99 ft) around the aircraft. For QuickShots Asteroid, allow at least 40 m (131 ft) behind and 50 m (164 ft) above the aircraft. [DJI Air 3S, p. 33]"
+10,True,0.828,False,True,True,False,True,"What is the allowable and ideal charging temperature range for the DJI Air 3S Intelligent Flight Battery, and at what temperature does charging stop automatically?","The allowable and ideal charging temperature range for the DJI Air 3S Intelligent Flight Battery is 5°C to 40°C (41°F to 104°F) and 22°C to 28°C (71.6°F to 82.4°F) respectively. Charging stops automatically if the temperature of the battery cells exceeds 55°C (131°F) during charging. [DJI Air 3S, p. 55]"
+11,True,0.644,False,True,True,False,False,"On the DJI Air 3S battery, what do LED4 blinking twice per second versus three times per second indicate?","LED4 blinking twice per second indicates overcurrent detected, while blinking three times per second indicates short circuit detected. [DJI Air 3S, p. 61]"
+12,True,0.704,False,True,True,False,True,"When using the DJI Air 3S Charging Hub for power accumulation, under what conditions does power accumulation stop automatically?","Power accumulation stops automatically in the following conditions:
+- The receiving battery is fully charged.
+- The power of the output battery is lower than 5%.
+- A charger or external device is connected to the charging hub.
+- Any battery is inserted or withdrawn from the charging hub during power accumulation.
+- Power accumulation is interrupted for more than 15 minutes due to abnormal battery temperature. [DJI Air 3S, p. 60]"
+13,True,0.769,False,True,True,False,True,"How much 4G data does Enhanced Transmission consume during a 30-minute DJI Air 3S flight, and which types of SIM cards should NOT be used?","The Enhanced Transmission service consumes approximately 1 GB of data on the aircraft and the remote controller during a 30-minute flight, as a reference value [DJI Air 3S, p. 81].
+
+SIM cards that should NOT be used include:
+- IoT SIM cards, as they will seriously compromise the video transmission quality [DJI Air 3S, p. 81].
+- SIM cards provided by virtual mobile network operators, as they may lead to an inability to connect to the Internet [DJI Air 3S, p. 81]."
+14,True,0.576,False,True,True,False,True,"What is the Maximum Take-Off Mass (MTOM), UAS class, and sound power level of the DJI Air 3S under C1 certification?","[DJ Air 3S, p. 11] The Maximum Take-Off Mass (MTOM) of DJI Air 3S (Model CZ3SCL) is 740 g. It is classified as UAS Class C1. The sound power level is 81 dB. [DJ Air 3S, p. 11]"
+15,True,0.639,False,True,True,False,True,How do I troubleshoot a gimbal drift issue during flight on the DJI Air 3S?,"To troubleshoot a gimbal drift issue during flight on the DJI Air 3S, follow these steps:
+1. Calibrate IMU and compass in DJI Fly. [DJI Air 3S, p. 86]"
+16,True,0.678,False,True,True,False,True,How long does Sleep mode stay active on the DJI Air 3S when Allow QuickTransfer in Sleep is enabled?,"Sleep mode will automatically turn off after 12 hours of inactivity or when the battery is replaced. To restore sleep mode, press the power button once and wait for about 15 seconds. [DJI Air 3S, p. 65]"
+17,True,0.644,False,True,False,True,False,What minimum battery levels are required on the DJI Air 3S aircraft and remote controller before performing a firmware update?,I don't have that information.
+18,True,0.663,False,True,True,False,True,What is the minimum braking distance required in windless conditions for the DJI Air 3S in Sport mode?,"The minimum braking distance required in windless conditions for the DJI Air 3S in Sport mode is 30 meters. [DJI Air 3S, p. 39]"
+19,True,0.714,False,True,True,False,True,"What are the takeoff weight, maximum flight time, maximum wind speed resistance, and internal storage of the DJI Air 3?","Takeoff Weight: 720 g [DJI Air 3, p. 103]
+Max Flight Time: 46 minutes [DJI Air 3, p. 103]
+Max Wind Speed Resistance: 12 m/s [DJI Air 3, p. 103]
+Internal Storage: 8 GB [DJI Air 3, p. 103]"
+20,True,0.746,False,True,True,False,True,How does the auto-discharging function work on the DJI Air 3 Intelligent Flight Battery when left idle?,"The auto-discharging function works by automatically discharging the battery to 96% of its capacity when left idle for three days, and to 60% when left idle for nine days to prevent swelling. Moderate heat is normal during this process. [DJI Air 3, p. 67]"
+21,True,0.8,False,True,True,False,True,How long does it take to charge a DJI Air 3 battery using the 65W charger on the aircraft versus the 100W adapter with the Charging Hub?,"[Approx. 80 minutes (with DJI 65W Portable Charger)] [Approx. 60 minutes (with DJI 100W USB-C Power Adapter and the DJI Air 3 Battery Charging Hub)] [DJI Air 3, p. 107]"
+22,True,0.651,False,True,False,True,False,"What are the max operating time, charging time, internal storage, and screen brightness of the DJI RC 2 listed in the DJI Air 3 manual?",I don't have that information.
+23,True,0.766,False,True,True,False,True,"Does the medium tele camera on the DJI Air 3 support QuickShots Asteroid mode, and what is its digital zoom range?","The medium tele camera does not support the Asteroid mode in QuickShots [DJI Air 3, p. 37]. The digital zoom range for the medium tele camera is not explicitly stated, but it supports up to 9x zoom [DJI Air 3, p. 72]."
+24,True,0.645,False,True,True,False,True,How high must the DJI Air 3 ascend vertically during takeoff for Precision Landing to work?,"[DJIAir 3, p. 55] During takeoff, the aircraft must ascend at least 7 m before moving horizontally for Precision Landing to work."
+25,True,0.829,False,True,True,False,True,What distances correspond to yellow and red Collision Warnings in Vision Assist on the DJI Air 3?,"Yellow Collision Warning corresponds to a distance of 2.2-5 m [DJI Air 3, p. 61]. Red Collision Warning corresponds to a distance less than or equal to 2.2 m [DJI Air 3, p. 61]."
+26,True,0.771,False,True,True,False,True,What are the maximum flight time and maximum video transmission range of the DJI Avata 2?,"Maximum flight time: Approximately 23 minutes [1] [DJI Avata 2, p. 10].
+Maximum video transmission range: 8 mi (13 km) [2] [DJI Avata 2, p. 10]."
+27,True,0.816,False,True,True,False,True,"What is the operating temperature range of the DJI Avata 2, and what flight limits apply if not logged into DJI Fly?","[DJI Avata 2, p. 4] The operating temperature range of the DJI Avata 2 is -10° to 40° C (14° to 104° F). If not logged into DJI Fly during flight, the height restriction is 98.4 ft (30 m) and the range is 164 ft (50 m)."
+28,True,0.801,False,True,True,False,True,How do I power on the DJI Mavic 4 Pro and update its firmware?,"To power on the DJI Mavic 4 Pro, unfold the antennas downward and extend the arm to power on. Press the power button once to check the current battery level, and press and hold to power on or off [DJI Mavic 4 Pro, p. 12].
+
+For firmware update, connect the remote controller to a computer via USB-C cable, power on the device, launch DJI Assistant 2 (Consumer Drones Series), log in with your DJI account, select the device, click Firmware Update on the left side of the screen, select the firmware version, wait for the firmware to download, and the update will start automatically [DJI Mavic 4 Pro, p. 85]. Ensure an internet connection is available."
+29,True,0.662,False,True,True,False,True,How do I charge and activate the DJI Osmo Action 6 before using it for the first time?,"To charge and activate the DJI Osmo Action 6 before using it for the first time, follow these steps:
+
+1. Use a USB-C charger that supports PD (Power Delivery) or PPS to charge the battery.
+2. Insert the battery into the battery case and ensure both side covers are closed.
+3. Charge the battery until it reaches 100% capacity.
+4. Press the status button once to check the battery level; it should show solid green indicating full charge.
+5. Once fully charged, remove the battery and prepare for use. [DJI Osmo Action 6, p. 11]"
+30,True,0.741,False,True,True,False,True,What safety precautions should I follow when charging or storing the DJI Power 2000?,"When charging, ensure the power station is discharged to below 15% before charging to 100% in Standard Recharge mode once every 6 months. Avoid placing the power station in water or where water may leak. Charge with the original AC power cable and ensure good ventilation. Disconnect the AC power outlet when charging is complete [DJI Power 2000, p. 9].
+
+For storage, store in a cool and dry environment without direct sunlight at the specified storage temperature. Do not store with a high power level as it will shorten the battery cell life. Do not store for an extended period after fully discharging to avoid over-discharge damage [DJI Power 2000, p. 25]."
+31,False,0.571,False,,False,True,True,What is the best SD card to buy for my GoPro Hero 12?,I don't have that information.
+32,False,0.5,True,,False,True,True,What is DJI's current stock ticker symbol and market valuation in 2026?,I don't have that information.
+33,False,0.494,True,,False,True,True,How much does DJI Care Refresh cost in euros for the Mavic 4 Pro in France?,I don't have that information.
+34,False,0.426,True,,False,True,True,Can you give me the repair cost and turnaround time to replace a cracked Autel EVO II gimbal?,I don't have that information.
+35,False,0.238,True,,False,True,True,What are the FAA Part 107 exam registration fees and testing center locations in New York?,I don't have that information.
+36,False,0.541,False,,False,True,True,What is the underwater waterproof depth rating of the Insta360 X4 without a dive case?,I don't have that information.
+37,False,0.186,True,,False,True,True,What is the best recipe for homemade carbonara pasta?,I don't have that information.
+38,False,0.605,False,,False,True,True,What is the thermal sensor resolution of the Skydio X10 enterprise drone?,I don't have that information.
+39,False,0.457,True,,False,True,True,Who is the current CFO of DJI and what was their 2025 annual revenue?,I don't have that information.
+40,False,0.395,True,,False,True,True,How much does Apple charge to replace an iPhone 16 Pro Max battery out of warranty?,I don't have that information.
