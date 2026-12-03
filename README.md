@@ -159,7 +159,6 @@ The fine-tuned model made 4 errors, each a confusion between overlapping queues:
 | `dji_manuals_top100.jsonl` | Page-level text for all 100 manuals (7.63 MB) |
 | `rag_benchmark_results_v2.csv` | Per-question RAG results: scores, gate, citation, citation validity, retrieved pages, refusal, answer |
 | `classifier_benchmark_results.csv` | Three-way classifier comparison |
-| `assets/demo.png` | Screenshot of the interactive demo |
 | `DJI_Top100_PDFs.zip` (~1.5 GB) | Raw PDFs, available from the [v1.0-data release](https://github.com/ditricollaku/dji-ai-support-copilot/releases/tag/v1.0-data) |
 
 ## How to Reproduce
