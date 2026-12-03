@@ -1,0 +1,13 @@
+pymupdf>=1.24
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+transformers>=4.56
+accelerate>=0.34
+datasets>=2.20
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26
+torch>=2.2
+ipywidgets>=8.0
+gradio>=4.44
+spaces
