@@ -1,4 +1,4 @@
 Model,Test Accuracy,Macro F1,Latency (ms/ticket)
-1. Untrained Base DistilBERT,25.0%,0.100,1.4
-2. Plain-Prompt LLM (Qwen2.5-3B),88.3%,0.882,355.9
-3. Fine-Tuned DistilBERT,93.3%,0.933,0.7
+1. Untrained Base DistilBERT,25.0%,0.100,1.5
+2. Plain-Prompt LLM (Qwen2.5-3B),88.3%,0.882,365.4
+3. Fine-Tuned DistilBERT,93.3%,0.933,0.6
