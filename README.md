@@ -32,16 +32,19 @@ Customer ticket
                                                     LLM refuses? ─┴──► Queue overridden
                                                                         to Out_of_Scope
 ```
-
 ## Demo
 
-<img width="1286" height="705" alt="Screenshot 2026-12-03 at 17 50 47" src="https://github.com/user-attachments/assets/5fdcdb27-7123-4250-abcc-a38d96bc7376" />
+**Live app:** [huggingface.co/spaces/ditricollaku/dji-ai-support-copilot](https://huggingface.co/spaces/ditricollaku/dji-ai-support-copilot) (Gradio app in `app.py`, running Qwen2.5-3B on ZeroGPU). You can also run the same pipeline in the last part of the notebook.
 
+One ticket goes in, and a single view shows the routing decision, the grounded answer and the evidence behind it.
 
-*Example ticket in the notebook demo: "How does the auto-discharging function work on the DJI Air 3 Intelligent Flight Battery when left idle?"
-The fine-tuned DistilBERT routes it to **Battery_and_Power**. The product scope is detected as `dji-air-3` and the similarity gate passes, so Qwen2.5-3B returns a grounded answer citing `[DJI Air 3, p. 67]`. The demo also shows the probabilities for all four queues and the top retrieved manual excerpts with their cosine scores.*
+<img width="1263" height="962" alt="Screenshot 2026-12-04 at 00 41 15" src="https://github.com/user-attachments/assets/2ac28046-da6c-4965-8772-50815736fa91" />
 
-Try it yourself on the [Hugging Face Space](https://huggingface.co/spaces/ditricollaku/dji-ai-support-copilot) (Gradio app in `app.py`, running Qwen2.5-3B on ZeroGPU), or run the last part of the notebook.
+*In-scope ticket: "How does the auto-discharging function work on the DJI Air 3 Intelligent Flight Battery when left idle?" The fine-tuned DistilBERT routes it to **Battery_and_Power**, the product is detected as DJI Air 3, and the top similarity passes the 0.59 gate, so Qwen2.5-3B answers with a citation to the manual page. The app also shows the probabilities for all four queues and the retrieved manual excerpts with their cosine scores.*
+
+<img width="1275" height="926" alt="Screenshot 2026-12-04 at 00 41 51" src="https://github.com/user-attachments/assets/4df44bec-d94e-410b-a83a-2088e09408f2" />
+
+*Out-of-scope ticket: "What is the best SD card to buy for my GoPro Hero 12?" No DJI manual covers it, the top similarity falls below the gate, and the copilot refuses instead of guessing. The ticket is re-routed to `Out_of_Scope`.*
 
 ## Data
 
