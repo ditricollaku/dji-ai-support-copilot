@@ -3,7 +3,7 @@
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ditricollaku/dji-ai-support-copilot/blob/main/dji-ai-technical-support-copilot.ipynb)
 [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Live%20Demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/ditricollaku/dji-ai-support-copilot)
 
-**Course:** Business Data Science · AIDAMS (Prof. Hassan Amraoui)
+**Course:** Business Data Science · AIDAMS (Prof. Hassan Amraoui)  
 **Group Members:** Margarita Yashina, Amélie Robert, Bhavika Chandru, Ditri Çollaku
 
 > Academic project. Not affiliated with or endorsed by DJI. All product manuals remain the property of SZ DJI Technology Co., Ltd. and are used here for educational, non-commercial purposes only.
@@ -32,6 +32,16 @@ Customer ticket
                                                     LLM refuses? ─┴──► Queue overridden
                                                                         to Out_of_Scope
 ```
+
+## Demo
+
+<img width="1286" height="705" alt="Screenshot 2026-12-03 at 17 50 47" src="https://github.com/user-attachments/assets/5fdcdb27-7123-4250-abcc-a38d96bc7376" />
+
+
+*Example ticket: "How does the auto-discharging function work on the DJI Air 3 Intelligent Flight Battery when left idle?"
+The fine-tuned DistilBERT routes it to **Battery_and_Power** (90.4% confidence). The product scope is detected as `dji-air-3` and the similarity gate passes, so Qwen2.5-3B returns a grounded answer citing `[DJI Air 3, p. 67]`. The demo also shows the probabilities for all four queues and the top retrieved manual excerpts with their cosine scores.*
+
+Try it yourself on the [Hugging Face Space](https://huggingface.co/spaces/ditricollaku/dji-ai-support-copilot), or run the last part of the notebook.
 
 ## Data
 
@@ -130,6 +140,7 @@ The fine-tuned model made 4 errors, each a confusion between overlapping queues:
 | `dji_manuals_top100.jsonl` | Page-level text for all 100 manuals (7.63 MB) |
 | `rag_benchmark_results_v2.csv` | Per-question RAG results: scores, gate, citation, refusal, answer |
 | `classifier_benchmark_results.csv` | Three-way classifier comparison |
+| `assets/demo.png` | Screenshot of the interactive demo |
 | `DJI_Top100_PDFs.zip` (~1.5 GB) | Raw PDFs, available from the [v1.0-data release](https://github.com/ditricollaku/dji-ai-support-copilot/releases/tag/v1.0-data) |
 
 ## How to Reproduce
